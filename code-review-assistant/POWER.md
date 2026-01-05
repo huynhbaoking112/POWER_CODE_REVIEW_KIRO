@@ -3,7 +3,7 @@ name: "code-review-assistant"
 displayName: "Code Review Assistant"
 description: "AI-powered code review using Git MCP server. Review uncommitted changes, branch diffs, or specific commits with detailed feedback on code quality, bugs, security, and best practices."
 keywords: ["code-review", "git-diff", "pull-request", "code-quality", "review"]
-author: "Kiro User"
+author: "Alex Huynh"
 ---
 
 # Code Review Assistant
